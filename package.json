@@ -56,7 +56,7 @@
     "dotenv": "^18.0.9",
     "expo-app-loading": "^2.1.1",
     "expo-font": "^14.0.11",
-    "mongoose": "^9.11.4",
+    "mongoose": "^9.12.2",
     "react-native-qrcode-svg": "^6.3.21",
     "react-native-svg": "15.12.1",
     "react-native-vector-icons": "^10.3.0"
